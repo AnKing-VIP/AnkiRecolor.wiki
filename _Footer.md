@@ -1,4 +1,8 @@
-### If you like these, please consider donating to this project
+<div align="center">
+
+<h3> If you like these, please consider donating to this project. </h3>
+
+</div>
 
 <p align="center">
 <a href="https://www.ankingmed.com" rel="nofollow"><img src="https://raw.githubusercontent.com/AnKingMed/My-images/master/AnKing/AnKingSmall.png?raw=true"></a><a href="https://www.ankingmed.com" rel="nofollow"><img src="https://raw.githubusercontent.com/AnKingMed/My-images/master/AnKing/TheAnKing.png?raw=true"></a>
