@@ -1,1 +1,1 @@
-** [Home](https://github.com/AnKingMed/AnkiRecolor/wiki)**
+**[Home](https://github.com/AnKingMed/AnkiRecolor/wiki)**
