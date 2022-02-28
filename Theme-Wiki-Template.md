@@ -1,4 +1,4 @@
-Instructions:
+## Instructions to upload your template to the wiki:
 
 1. Create a new page. 
 
