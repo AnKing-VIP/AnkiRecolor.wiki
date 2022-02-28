@@ -1,6 +1,5 @@
 Welcome to the AnkiRecolor wiki!
 
-* [[Home]]
 * [[How to install Themes]]
 * [[Themes]]
   * [[Nord|Nord Theme]]
