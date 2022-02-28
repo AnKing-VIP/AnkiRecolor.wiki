@@ -1,5 +1,3 @@
-"AnKing > ReColor > Advanced" config editor.
-
 
 1. Install the [Anki ReColor](https://ankiweb.net/shared/info/688199788) add-on and restart Anki.
 
