@@ -1,4 +1,3 @@
-# AnkiRecolor Themes
 
 You can edit this page and upload your favorite themes!
 
