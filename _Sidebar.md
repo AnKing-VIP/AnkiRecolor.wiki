@@ -1,4 +1,5 @@
 * [[Home]]
+* [[How to install Themes]]
 * [[Themes]]
   * [[Nord|Nord Theme]]
   * [[Solarized|Solarized Theme]]
