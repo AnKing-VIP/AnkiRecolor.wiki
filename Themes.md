@@ -6,6 +6,9 @@ You can edit this page and upload your favorite themes!
 
 ![image](https://user-images.githubusercontent.com/68623691/155915100-02364282-4946-44c0-9293-41e1889bed21.png)
 
+![image](https://user-images.githubusercontent.com/73290412/155977209-efa344d9-d467-451f-a063-0142187f934a.png)
+
+
 ## [[Solarized|Solarized Theme]]
 
 ![image](https://user-images.githubusercontent.com/68623691/155918266-75cfb09b-43cc-4cf0-ab16-4b53a3a5d93b.png)
