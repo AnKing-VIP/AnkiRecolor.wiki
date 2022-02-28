@@ -1,6 +1,6 @@
 * ### [[Home]]
 * ### [[Themes]]
-  * ### [[Nord Theme]]
-  * ### [[Solarized Theme]]
-  * ### [[Solarized Dark Mode Theme]]
+  * ### [[Nord|Nord Theme]]
+  * ### [[Solarized|Solarized Theme]]
+  * ### [[Solarized Dark Mode|Solarized Dark Mode Theme]]
 
