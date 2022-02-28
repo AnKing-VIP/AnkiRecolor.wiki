@@ -1,8 +1,9 @@
 Created by [u/Various_Breadfruit48](https://www.reddit.com/user/Various_Breadfruit48/)
 
+## Screenshot
 ![image](https://user-images.githubusercontent.com/68623691/155915100-02364282-4946-44c0-9293-41e1889bed21.png)
 
-
+## Snippet
 ```json
 {
     "colors": {
