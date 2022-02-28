@@ -4,12 +4,12 @@
 1. Click the **Anking** menu at the top.
 
    <!-- Original image width is 1010 -->
-   <img width="600" alt="image" src="https://user-images.githubusercontent.com/68623691/155920296-76cf0b05-b494-48ea-972e-dc1e80144df3.png">
+   <img width="600" alt="image" src="https://user-images.githubusercontent.com/68623691/155922896-370dfa4d-8ea1-46df-ab28-f1325164854a.png">
+
 
 1. Click **ReColor** in the menu.
 
-   <!-- Original image width is 1010 -->
-   <img width="600" alt="image" src="https://user-images.githubusercontent.com/68623691/155920764-2310a82e-cd82-44d5-b071-a215fd55b47f.png">
+   <img width="600" alt="image" src="https://user-images.githubusercontent.com/68623691/155922777-adac8db9-9979-4737-a985-1f923c77d648.png">
 
 1. Click the **Advanced** button on the bottom right of the window. 
 
