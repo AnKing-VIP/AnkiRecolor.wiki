@@ -1,6 +1,6 @@
 * [[Home]]
 * [[How to install Themes]]
-* [[Theme Wiki Template]]
+* [[How to upload your theme to the wiki]]
 * [[Themes]]
   * [[Nord|Nord Theme]]
   * [[Solarized|Solarized Theme]]
