@@ -1,3 +1,6 @@
-### [Home](https://github.com/AnKingMed/AnkiRecolor/wiki)
-### [Themes](https://github.com/AnKingMed/AnkiRecolor/wiki/Themes)
-* ### [[Nord]]
+* ### [[Home]]
+* ### [[Themes]]
+  * ### [[Nord Theme]]
+  * ### [[Solarized Theme]]
+  * ### [[Solarized Dark Mode Theme]]
+
