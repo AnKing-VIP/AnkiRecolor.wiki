@@ -1,6 +1,6 @@
 Welcome to the AnkiRecolor wiki!
 
-* [[How to install Themes]]
+* [[How to install themes into Anki]]
 * [[How to upload your theme to the wiki]]
 * [[Themes]]
   * [[Nord|Nord Theme]]
