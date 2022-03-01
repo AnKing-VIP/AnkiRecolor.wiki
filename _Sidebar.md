@@ -2,6 +2,7 @@
 * [[How to install themes into Anki]]
 * [[How to upload your theme to the wiki]]
 * [[Themes]]
+  * [[Horizon|Horizon Theme]]
   * [[Nord|Nord Theme]]
   * [[One Darkest|One Darkest Theme]]
   * [[Solarized|Solarized Theme]]
