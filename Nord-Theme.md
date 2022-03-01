@@ -1,15 +1,18 @@
 Created by [u/Various_Breadfruit48](https://www.reddit.com/user/Various_Breadfruit48/)
 
-## Screenshot
+
+## Info
+
+Use Anki's dark mode setting to switch between the light and dark themes. 
+
+
+## Screenshots
 ### Dark theme
   ![image](https://user-images.githubusercontent.com/73290412/155923384-284d958a-39a6-4428-b88b-25c965942042.png)
   
 ### Light theme
   ![image](https://user-images.githubusercontent.com/73290412/155977209-efa344d9-d467-451f-a063-0142187f934a.png)
 
-## Notes
-
-Use Anki's dark mode setting to switch between the light and dark themes. 
 
 ## Snippet
 ```json
