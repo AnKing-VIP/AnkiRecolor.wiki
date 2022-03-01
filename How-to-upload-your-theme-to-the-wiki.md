@@ -17,13 +17,14 @@
 Created by XYZ
 
 
+## Info
+
+Add description, notes, etc
+
 ## Screenshots
 
 Paste image(s) here.
 
-## Notes
-
-Add any optional notes.
 
 ## Snippet
 ```json
