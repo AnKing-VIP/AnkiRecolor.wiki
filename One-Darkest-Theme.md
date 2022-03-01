@@ -1,6 +1,8 @@
 Created by [Lajack](https://github.com/Lajck)
 
-## Screenshot
+## Info
+
+## Screenshots
 
 ![image](https://user-images.githubusercontent.com/9508518/156137852-55fb9d4c-7911-447d-bd92-f788e1552f0d.png)
 
