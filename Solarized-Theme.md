@@ -5,10 +5,8 @@ Created by [u/BlueGreenMagick](https://www.reddit.com/user/BlueGreenMagick/)
 
 If theme does not work, set Anki to light mode. 
 
-## Screenshot
+## Screenshots
 ![image](https://user-images.githubusercontent.com/68623691/155918266-75cfb09b-43cc-4cf0-ab16-4b53a3a5d93b.png)
-
-
 
 ## Snippet
 ```json
