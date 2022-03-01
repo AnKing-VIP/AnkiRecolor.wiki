@@ -1,6 +1,8 @@
 Created by [u/No_Walk9711](https://www.reddit.com/user/No_Walk9711/)
 
-## Screenshot
+## Info
+
+## Screenshots
 ![image](https://user-images.githubusercontent.com/68623691/155918300-835df0ff-6a6c-4ce0-b54c-4bde705ccbce.png)
 
 ## Snippet
