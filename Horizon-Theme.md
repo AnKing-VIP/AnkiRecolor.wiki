@@ -4,7 +4,7 @@
 Created by doinkmachine
 
 
-## Screenshot
+## Screenshots
 
 
 ![image](https://user-images.githubusercontent.com/31905508/156254197-299914b2-f5b0-47d5-a320-c4f127d8e25a.png)
