@@ -19,8 +19,11 @@ Created by XYZ
 
 ## Screenshot
 
-
 Paste image here
+
+## Notes
+
+Add any optional notes.
 
 ## Snippet
 ```json
