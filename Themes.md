@@ -17,6 +17,6 @@ You can edit this page and upload your favorite themes!
 
 ![image](https://user-images.githubusercontent.com/68623691/155918266-75cfb09b-43cc-4cf0-ab16-4b53a3a5d93b.png)
 
-## [[Solarized Dark Mode|Solarized Dark Mode Theme]]
+## [[Solarized Dark|Solarized Dark Theme]]
 
 ![image](https://user-images.githubusercontent.com/68623691/155918300-835df0ff-6a6c-4ce0-b54c-4bde705ccbce.png)
