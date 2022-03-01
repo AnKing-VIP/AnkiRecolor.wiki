@@ -17,9 +17,9 @@
 Created by XYZ
 
 
-## Screenshot
+## Screenshots
 
-Paste image here
+Paste image(s) here.
 
 ## Notes
 
