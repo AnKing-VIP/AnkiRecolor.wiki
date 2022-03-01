@@ -5,5 +5,5 @@
   * [[Nord|Nord Theme]]
   * [[One Darkest|One Darkest Theme]]
   * [[Solarized|Solarized Theme]]
-  * [[Solarized Dark Mode|Solarized Dark Mode Theme]]
+  * [[Solarized Dark|Solarized Dark Theme]]
 
