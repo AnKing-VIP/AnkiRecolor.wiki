@@ -1,6 +1,10 @@
 
 You can edit this page and upload your favorite themes!
 
+## [[Horizon|Horizon Theme]]
+
+![image](https://user-images.githubusercontent.com/31905508/156254197-299914b2-f5b0-47d5-a320-c4f127d8e25a.png)
+![image](https://user-images.githubusercontent.com/31905508/156254227-4adf1dff-c2d9-40db-82e9-5d0cd5a2c543.png)
 
 ## [[Nord|Nord Theme]]
 
