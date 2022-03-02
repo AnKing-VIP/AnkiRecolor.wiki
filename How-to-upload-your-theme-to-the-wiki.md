@@ -12,6 +12,7 @@
 
 1. After that, you can remove these instructions from the top of the new page (everything above the horizon line - three stars).
 
+1. If you want to include the theme in the add-ons preset themes, create a Pull Request to this repo and add a .json file to the themes folder
 
 ***
 
