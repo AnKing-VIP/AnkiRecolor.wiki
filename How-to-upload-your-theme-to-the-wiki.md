@@ -12,7 +12,7 @@
 
 1. After that, you can remove these instructions from the top of the new page (everything above the horizon line - three stars).
 
-1. If you want to include the theme in the add-ons preset themes, create a Pull Request to this repo and add a .json file to the themes folder. (If you don't know how to do this, you can just make a new 'Issue' that you added a theme and we can do it whenever we have time)
+1. If you want to include the theme in the add-ons preset themes, create a Pull Request to this repo and add a .json file to the [themes folder](https://github.com/AnKingMed/AnkiRecolor/tree/main/src/addon/themes). Put (dark) or (light) in the file name if only one mode is supported. (If you don't know how to do this, you can just make a new 'Issue' that you added a theme and we can do it whenever we have time)
 
 ***
 
