@@ -1,10 +1,10 @@
 
 You can edit this page and upload your favorite themes!
 
-## [[GEMki|GEMki Burnt Sienna]]
+## [[GEMki Burnt Sienna|GEMki Burnt Sienna]]
 ![image](https://i.imgur.com/qKVQAC6.jpg)
 
-## [[GEMki|GEMki Purple]]
+## [[GEMki Purple|GEMki Purple]]
 ![image](https://i.imgur.com/98lJbVF.jpg)
 
 ## [[Horizon|Horizon Theme]]
