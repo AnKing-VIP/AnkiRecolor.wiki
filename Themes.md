@@ -1,6 +1,12 @@
 
 You can edit this page and upload your favorite themes!
 
+## [[GEMki|GEMki Burnt Sienna]]
+![image](https://i.imgur.com/qKVQAC6.jpg)
+
+## [[GEMki|GEMki Purple]]
+![image](https://i.imgur.com/98lJbVF.jpg)
+
 ## [[Horizon|Horizon Theme]]
 
 ![image](https://user-images.githubusercontent.com/31905508/156254197-299914b2-f5b0-47d5-a320-c4f127d8e25a.png)
