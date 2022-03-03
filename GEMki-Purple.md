@@ -1,10 +1,10 @@
 
-Created by XYZ
+Created by Cillian Scott (github.com/CillySu)
 
 
 ## Info
 
-Add description, notes, etc
+GEMki is a dark colour scheme for anki which comes in red and purple flavours
 
 ## Screenshots
 
