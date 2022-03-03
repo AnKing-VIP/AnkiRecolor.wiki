@@ -8,7 +8,7 @@ GEMki is a dark colour scheme for anki which comes in red and purple flavours
 
 ## Screenshots
 
-![GEMki Purple](https://imgur.com/98lJbVF)
+![GEMki Purple](https://i.imgur.com/98lJbVF.jpg)
 
 
 ## Snippet
