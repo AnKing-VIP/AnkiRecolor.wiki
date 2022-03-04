@@ -14,7 +14,7 @@
 
 1. Make sure to add your theme to the list in the following locations:
    1. [[Home]]
-   1. [[Sidebar|_Sidebar]]
+   1. [[Sidebar|https://github.com/AnKingMed/AnkiRecolor/wiki/_Sidebar/_edit]]
    1. [[Themes]]
 
 
