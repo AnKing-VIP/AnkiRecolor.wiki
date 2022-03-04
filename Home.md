@@ -3,6 +3,8 @@ Welcome to the AnkiRecolor wiki!
 * [[How to install themes into Anki]]
 * [[How to upload your theme to the wiki]]
 * [[Themes]]
+  * [[GEMki Burnt Sienna|GEMki Burnt Sienna]]
+  * [[GEMki Purple|GEMki Purple]]
   * [[Horizon|Horizon Theme]]
   * [[Nord|Nord Theme]]
   * [[One Darkest|One Darkest Theme]]
