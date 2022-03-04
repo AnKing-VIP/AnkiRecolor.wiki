@@ -1,9 +1,11 @@
 ***
 
 
-Created by doinkmachine
+Created by [doinkmachine](https://www.reddit.com/user/hypoxify/)
 
 ## Info
+
+Port of the [Horizon](https://horizontheme.netlify.app/) VSCode theme.
 
 ## Screenshots
 
