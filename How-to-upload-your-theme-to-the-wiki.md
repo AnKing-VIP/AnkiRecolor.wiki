@@ -7,7 +7,7 @@
    1. Name
    1. Info
       - This can be a description, notes, etc.
-   1. Images
+   1. Screenshots
       - Copy the image and <kbd>Ctrl</kbd> + <kbd>v</kbd> (Windows)/ <kbd>Command</kbd> + <kbd>v</kbd> (Mac) the screenshot image right into the wiki editor. This will make GitHub upload the image.
    1. Snippet (JSON format)
 
