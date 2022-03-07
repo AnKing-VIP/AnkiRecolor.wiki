@@ -4,15 +4,17 @@
 1. Go into the edit mode of this page and copy contents of this page into the new page. 
 
 1. Fill in following in the template (below the horizontal line - three stars):
-   1. Name of creator
-   1. Info about addon - description, notes, etc
-   1. <kbd>Ctrl</kbd> + <kbd>V</kbd> / <kbd>command</kbd> + <kbd>V</kbd> the screenshot image right into the wiki editor (that will make GitHub upload the image)
-   1. JSON snippet
+   1. Name
+   1. Info
+      - This can be a description, notes, etc.
+   1. Images
+      - Copy the image and <kbd>Ctrl</kbd> + <kbd>v</kbd> (Windows)/ <kbd>Command</kbd> + <kbd>v</kbd> (Mac) the screenshot image right into the wiki editor. This will make GitHub upload the image.
+   1. Snippet (JSON format)
 
 
-1. After that, you can remove these instructions from the top of the new page (everything above the horizon line - three stars).
+1. You can now remove these instructions from the top of the new page (everything above the horizon line - three stars).
 
-1. Make sure to add your theme to the list in the following locations:
+1. Make sure to add your newly-created theme page to the following locations:
    1. [[Home]]
    1. [[Sidebar|https://github.com/AnKingMed/AnkiRecolor/wiki/_Sidebar/_edit]]
    1. [[Themes]]
