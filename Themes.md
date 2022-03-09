@@ -1,6 +1,9 @@
 
 You can edit this page and upload your favorite themes!
 
+## [[Dracula|Dracula]]
+![image](https://user-images.githubusercontent.com/73290412/157464111-6e6916b7-ad1b-42df-bbb2-cc3794eab5b2.png)
+
 ## [[GEMki Burnt Sienna|GEMki Burnt Sienna]]
 ![image](https://i.imgur.com/qKVQAC6.jpg)
 
