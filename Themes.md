@@ -1,5 +1,7 @@
 
 You can edit this page and upload your favorite themes!
+## [[Catppuccin|Catppuccin]]
+![image](https://user-images.githubusercontent.com/104799873/166563780-fd2ec9df-d9b6-471d-b84b-aeadd863e0e7.png)
 
 ## [[Dracula|Dracula]]
 ![image](https://user-images.githubusercontent.com/73290412/157464111-6e6916b7-ad1b-42df-bbb2-cc3794eab5b2.png)
