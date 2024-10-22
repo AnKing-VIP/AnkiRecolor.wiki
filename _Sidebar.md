@@ -11,4 +11,5 @@
   * [[One Darkest|One Darkest Theme]]
   * [[Solarized|Solarized Theme]]
   * [[Solarized Dark|Solarized Dark Theme]]
+  * [[Gruvbox|Gruvbox]]
 
