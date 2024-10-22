@@ -35,3 +35,7 @@ You can edit this page and upload your favorite themes!
 ## [[Solarized Dark|Solarized Dark Theme]]
 
 ![image](https://user-images.githubusercontent.com/68623691/155918300-835df0ff-6a6c-4ce0-b54c-4bde705ccbce.png)
+
+## [[Gruvbox|Gruvbox]]
+
+![2024-10-22_22:08:52](https://github.com/user-attachments/assets/76f8f8af-e598-490f-9b22-683a624c767a)
