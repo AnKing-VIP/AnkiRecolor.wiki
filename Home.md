@@ -12,5 +12,5 @@ Welcome to the AnkiRecolor wiki!
   * [[One Darkest|One Darkest Theme]]
   * [[Solarized|Solarized Theme]]
   * [[Solarized Dark|Solarized Dark Theme]]
-
+  * [[Gruvbox|Gruvbox]]
 
