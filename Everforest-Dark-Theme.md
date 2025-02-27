@@ -7,12 +7,13 @@ Created by anarchy1923 aka Droidrush
 
 ## Info
 
-Everforest Dark theme for Anki Recolor 
-    - Based on comfortable and Pleasing [Everforest](https://github.com/sainnhe/everforest)!
-    - Green based but warm toned. 
-    - Implemented out of obsessive compulsion.
-    - Font used in the screenshot - Inter
-    - Only supports dark mode (for now).
+* Everforest Dark theme for Anki Recolor .
+* Based on comfortable and Pleasing [Everforest](https://github.com/sainnhe/everforest)
+* Uses the Everforest Dark Medium Color Palette.
+* Green based but warm toned. 
+* Implemented out of obsessive compulsion.
+* Font used in the screenshot - Inter.
+* Only supports dark mode (for now).
 
 ## Screenshots
 ![Screenshot from 2025-02-26 21-36-28](https://github.com/user-attachments/assets/71ca0b84-fd1e-4b8e-b5c8-7c2d3c6e97e3)
