@@ -1,6 +1,6 @@
 Created by George Ingebretsen
 
-Info
+## Info
 - [Flexoki](https://stephango.com/flexoki) theme by Steph Ango.
 - Both Dark & Light
 
@@ -9,7 +9,8 @@ Screenshots
 <img width="711" alt="image" src="https://github.com/user-attachments/assets/bb4f0391-73cb-4ea3-abb4-a7065bbbb703" />
 
 
-Snippet
+## Snippet
+```
 {
     "colors": {
         "ACCENT_CARD": [
@@ -335,3 +336,4 @@ Snippet
         "minor": 1
     }
 }
+```
