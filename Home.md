@@ -14,4 +14,4 @@ Welcome to the AnkiRecolor wiki!
   * [[Solarized Dark|Solarized Dark Theme]]
   * [[Gruvbox|Gruvbox]]
   * [[Everforest Dark|Everforest Dark Theme]]
-
+  * [[Icy Blue|Icy Blue]]
