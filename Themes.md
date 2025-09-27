@@ -39,3 +39,7 @@ You can edit this page and upload your favorite themes!
 ## [[Gruvbox|Gruvbox]]
 
 ![2024-10-22_22:08:52](https://github.com/user-attachments/assets/76f8f8af-e598-490f-9b22-683a624c767a)
+
+## [[Icy Blue|Icy Blue]]
+<img width="940" height="518" alt="image" src="https://github.com/user-attachments/assets/16f99b50-34ac-4b43-9445-217e8464db78" />
+<img width="940" height="517" alt="image" src="https://github.com/user-attachments/assets/4f6711ff-b644-4331-aa46-38266d67b9ef" />
