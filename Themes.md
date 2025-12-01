@@ -44,5 +44,5 @@ You can edit this page and upload your favorite themes!
 <img width="940" height="518" alt="image" src="https://github.com/user-attachments/assets/16f99b50-34ac-4b43-9445-217e8464db78" />
 <img width="940" height="517" alt="image" src="https://github.com/user-attachments/assets/4f6711ff-b644-4331-aa46-38266d67b9ef" />
 
-##[[Tokyo Night|Tokyo Night]]
+## [[Tokyo Night|Tokyo Night]]
 <img width="959" height="538" alt="image" src="https://github.com/user-attachments/assets/9006a89a-be86-4362-95fa-189ca1a11adb" />
