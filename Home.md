@@ -15,3 +15,5 @@ Welcome to the AnkiRecolor wiki!
   * [[Gruvbox|Gruvbox]]
   * [[Everforest Dark|Everforest Dark Theme]]
   * [[Icy Blue|Icy Blue]]
+  * [Tokyo Night|Tokyo Night]]
+
